@@ -1,7 +1,7 @@
 # Руководство пользователя
 
 ## Установка
-1. Standalone версия[Standalone](https://github.com/52AnTIMateria812/scrMiners/releases/tag/v1.0.0)
+1. Standalone версия [Standalone](https://github.com/52AnTIMateria812/scrMiners/releases/tag/v1.0.0)
    - Скачивание
    - Распаковка
    - Запуск

@@ -99,6 +99,6 @@ ScrMiners предназначен для:
    - Перезапустите приложение
 
 ## Дополнительные ресурсы
-- [Исходный код на GitHub](https://github.com/ваш-username/scrMiners)
-- [Список изменений](https://github.com/ваш-username/scrMiners/releases)
-- [Отчеты об ошибках](https://github.com/ваш-username/scrMiners/issues)
+- [Исходный код на GitHub](https://github.com/52AnTIMateria812/scrMiners)
+- [Список изменений](https://github.com/52AnTIMateria812/scrMiners/releases)
+- [Отчеты об ошибках](https://github.com/52AnTIMateria812/scrMiners/issues)

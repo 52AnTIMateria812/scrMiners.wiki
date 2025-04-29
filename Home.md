@@ -1,4 +1,3 @@
-Welcome to the scrMiners wiki!
 # Добро пожаловать в ScrMiners wiki!
 
 ## Навигация
@@ -98,7 +97,4 @@ ScrMiners предназначен для:
    - Проверьте права доступа
    - Перезапустите приложение
 
-## Дополнительные ресурсы
-- [Исходный код на GitHub](https://github.com/52AnTIMateria812/scrMiners)
-- [Список изменений](https://github.com/52AnTIMateria812/scrMiners/releases)
-- [Отчеты об ошибках](https://github.com/52AnTIMateria812/scrMiners/issues)
+

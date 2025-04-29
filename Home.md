@@ -97,4 +97,8 @@ ScrMiners предназначен для:
    - Проверьте права доступа
    - Перезапустите приложение
 
+## Дополнительные ресурсы
+- [Исходный код на GitHub](https://github.com/52AnTIMateria812/scrMiners)
+- [Список изменений](https://github.com/52AnTIMateria812/scrMiners/releases)
+
 
